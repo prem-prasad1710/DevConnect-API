@@ -1,0 +1,266 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>DevConnect.API</name>
+    </assembly>
+    <members>
+        <member name="T:DevConnect.API.Controllers.PostController">
+            <summary>
+            Post controller handling HTTP requests for post operations
+            This demonstrates a simpler controller pattern focused on posts
+            Shows integration with repository pattern and response handling
+            </summary>
+        </member>
+        <member name="M:DevConnect.API.Controllers.PostController.#ctor(DevConnect.Infrastructure.Repositories.IPostRepository,DevConnect.Infrastructure.Repositories.IUserRepository,Microsoft.Extensions.Logging.ILogger{DevConnect.API.Controllers.PostController})">
+            <summary>
+            Constructor with dependency injection
+            </summary>
+            <param name="postRepository">Post repository dependency</param>
+            <param name="userRepository">User repository dependency</param>
+            <param name="logger">Logger dependency</param>
+        </member>
+        <member name="M:DevConnect.API.Controllers.PostController.GetPost(System.Int32)">
+            <summary>
+            Gets a post by ID
+            Demonstrates simple GET endpoint with repository pattern
+            </summary>
+            <param name="id">Post ID</param>
+            <returns>Post data or error response</returns>
+        </member>
+        <member name="M:DevConnect.API.Controllers.PostController.GetPosts(System.String,System.Nullable{System.Int32},System.Nullable{System.Boolean},System.Int32,System.Int32,System.String,System.String)">
+            <summary>
+            Gets posts with filtering and pagination
+            Demonstrates complex query handling
+            </summary>
+            <param name="searchTerm">Search term for title or content</param>
+            <param name="userId">Filter by user ID</param>
+            <param name="isPublished">Filter by published status</param>
+            <param name="page">Page number (default 1)</param>
+            <param name="pageSize">Items per page (default 10)</param>
+            <param name="sortBy">Sort field (default CreatedAt)</param>
+            <param name="sortDirection">Sort direction (default desc)</param>
+            <returns>Paginated posts list</returns>
+        </member>
+        <member name="M:DevConnect.API.Controllers.PostController.GetPostsByUser(System.Int32)">
+            <summary>
+            Gets posts by a specific user
+            Demonstrates user-specific filtering
+            </summary>
+            <param name="userId">User ID</param>
+            <returns>User's posts</returns>
+        </member>
+        <member name="M:DevConnect.API.Controllers.PostController.GetPopularPosts(System.Int32)">
+            <summary>
+            Gets popular posts based on likes
+            Demonstrates specialized endpoints
+            </summary>
+            <param name="count">Number of popular posts to retrieve (default 10)</param>
+            <returns>Popular posts list</returns>
+        </member>
+        <member name="M:DevConnect.API.Controllers.PostController.GetRecentPosts(System.Int32)">
+            <summary>
+            Gets recent posts
+            </summary>
+            <param name="count">Number of recent posts to retrieve (default 10)</param>
+            <returns>Recent posts list</returns>
+        </member>
+        <member name="M:DevConnect.API.Controllers.PostController.MapToPostDto(DevConnect.Domain.Entities.Post)">
+            <summary>
+            Maps Post entity to PostDto
+            Demonstrates mapping between domain and DTO layers
+            </summary>
+            <param name="post">Post entity</param>
+            <returns>Post DTO</returns>
+        </member>
+        <member name="T:DevConnect.API.Controllers.PostDto">
+            <summary>
+            DTO for Post data transfer
+            Demonstrates DTOs for API responses
+            </summary>
+        </member>
+        <member name="T:DevConnect.API.Controllers.PaginatedPostsDto">
+            <summary>
+            DTO for paginated posts response
+            </summary>
+        </member>
+        <member name="T:DevConnect.API.Controllers.UserController">
+            <summary>
+            User controller handling HTTP requests for user operations
+            This demonstrates:
+            - RESTful API design
+            - HTTP status codes and responses
+            - Input validation with data annotations
+            - Dependency injection in controllers
+            - Error handling and exception management
+            - Route configuration and parameter binding
+            - Action result patterns
+            </summary>
+        </member>
+        <member name="M:DevConnect.API.Controllers.UserController.#ctor(DevConnect.Application.Services.IUserService,Microsoft.Extensions.Logging.ILogger{DevConnect.API.Controllers.UserController})">
+            <summary>
+            Constructor with dependency injection
+            Demonstrates DI pattern in ASP.NET Core controllers
+            </summary>
+            <param name="userService">User service dependency</param>
+            <param name="logger">Logger dependency for structured logging</param>
+        </member>
+        <member name="M:DevConnect.API.Controllers.UserController.GetUser(System.Int32)">
+            <summary>
+            Gets a user by ID
+            Demonstrates GET endpoint with route parameters
+            </summary>
+            <param name="id">User ID</param>
+            <returns>User data or error response</returns>
+            <response code="200">User found and returned successfully</response>
+            <response code="404">User not found</response>
+            <response code="400">Invalid user ID provided</response>
+        </member>
+        <member name="M:DevConnect.API.Controllers.UserController.GetUserByEmail(System.String)">
+            <summary>
+            Gets a user by email address
+            Demonstrates query parameter binding and validation
+            </summary>
+            <param name="email">User email address</param>
+            <returns>User data or error response</returns>
+        </member>
+        <member name="M:DevConnect.API.Controllers.UserController.GetUsers(DevConnect.Application.DTOs.UserSearchDto)">
+            <summary>
+            Gets users with search and pagination
+            Demonstrates complex query parameters and model binding
+            </summary>
+            <param name="searchDto">Search and pagination parameters</param>
+            <returns>Paginated users list</returns>
+        </member>
+        <member name="M:DevConnect.API.Controllers.UserController.CreateUser(DevConnect.Application.DTOs.CreateUserDto)">
+            <summary>
+            Creates a new user
+            Demonstrates POST endpoint with request body validation
+            </summary>
+            <param name="createUserDto">User creation data</param>
+            <returns>Created user data</returns>
+            <response code="201">User created successfully</response>
+            <response code="400">Invalid input data or validation errors</response>
+            <response code="409">User with email already exists</response>
+        </member>
+        <member name="M:DevConnect.API.Controllers.UserController.UpdateUser(System.Int32,DevConnect.Application.DTOs.UpdateUserDto)">
+            <summary>
+            Updates an existing user
+            Demonstrates PUT endpoint for updates
+            </summary>
+            <param name="id">User ID to update</param>
+            <param name="updateUserDto">Update data</param>
+            <returns>Updated user data</returns>
+        </member>
+        <member name="M:DevConnect.API.Controllers.UserController.DeleteUser(System.Int32)">
+            <summary>
+            Deletes a user
+            Demonstrates DELETE endpoint
+            </summary>
+            <param name="id">User ID to delete</param>
+            <returns>Success or error response</returns>
+        </member>
+        <member name="M:DevConnect.API.Controllers.UserController.ChangeUserRole(System.Int32,DevConnect.Application.DTOs.ChangeUserRoleDto)">
+            <summary>
+            Changes a user's role
+            Demonstrates PATCH endpoint for partial updates
+            </summary>
+            <param name="id">User ID</param>
+            <param name="roleDto">New role data</param>
+            <returns>Updated user data</returns>
+        </member>
+        <member name="M:DevConnect.API.Controllers.UserController.DeactivateUser(System.Int32)">
+            <summary>
+            Deactivates a user account
+            Demonstrates soft delete operations
+            </summary>
+            <param name="id">User ID to deactivate</param>
+            <returns>Success or error response</returns>
+        </member>
+        <member name="M:DevConnect.API.Controllers.UserController.ReactivateUser(System.Int32)">
+            <summary>
+            Reactivates a user account
+            Demonstrates account reactivation
+            </summary>
+            <param name="id">User ID to reactivate</param>
+            <returns>Success or error response</returns>
+        </member>
+        <member name="T:DevConnect.API.Program">
+            <summary>
+            Main entry point for the DevConnect API application
+            This demonstrates:
+            - .NET 6+ minimal hosting model
+            - Dependency injection configuration
+            - Service registration patterns
+            - Database context setup
+            - Middleware configuration
+            - CORS configuration
+            - API documentation with Swagger
+            - Logging configuration
+            </summary>
+        </member>
+        <member name="M:DevConnect.API.Program.ConfigureServices(Microsoft.Extensions.DependencyInjection.IServiceCollection,Microsoft.Extensions.Configuration.IConfiguration)">
+            <summary>
+            Configures application services
+            Demonstrates comprehensive service registration
+            </summary>
+            <param name="services">Service collection</param>
+            <param name="configuration">Application configuration</param>
+        </member>
+        <member name="M:DevConnect.API.Program.ConfigureApp(Microsoft.AspNetCore.Builder.WebApplication)">
+            <summary>
+            Configures the application pipeline
+            Demonstrates middleware configuration and ordering
+            </summary>
+            <param name="app">Web application</param>
+        </member>
+        <member name="M:DevConnect.API.Program.InitializeDatabase(Microsoft.AspNetCore.Builder.WebApplication)">
+            <summary>
+            Initializes the database
+            Demonstrates database initialization and migration
+            </summary>
+            <param name="app">Web application</param>
+        </member>
+        <member name="T:DevConnect.API.Startup">
+            <summary>
+            Startup class for configuring services and middleware (Legacy .NET Core approach)
+            This demonstrates the traditional Startup class pattern used in .NET Core 3.1 and earlier
+            Note: .NET 6+ uses minimal hosting model in Program.cs, but this shows the classic approach
+            
+            This class demonstrates:
+            - Service configuration with dependency injection
+            - Middleware pipeline configuration
+            - Environment-specific configurations
+            - Database context setup
+            - CORS and API documentation setup
+            </summary>
+        </member>
+        <member name="P:DevConnect.API.Startup.Configuration">
+            <summary>
+            Application configuration
+            </summary>
+        </member>
+        <member name="M:DevConnect.API.Startup.#ctor(Microsoft.Extensions.Configuration.IConfiguration)">
+            <summary>
+            Constructor with configuration injection
+            </summary>
+            <param name="configuration">Application configuration</param>
+        </member>
+        <member name="M:DevConnect.API.Startup.ConfigureServices(Microsoft.Extensions.DependencyInjection.IServiceCollection)">
+            <summary>
+            Configures application services
+            This method gets called by the runtime. Use this method to add services to the container.
+            Demonstrates comprehensive service registration patterns
+            </summary>
+            <param name="services">Service collection for dependency injection</param>
+        </member>
+        <member name="M:DevConnect.API.Startup.Configure(Microsoft.AspNetCore.Builder.IApplicationBuilder,Microsoft.AspNetCore.Hosting.IWebHostEnvironment)">
+            <summary>
+            Configures the HTTP request pipeline
+            This method gets called by the runtime. Use this method to configure the HTTP request pipeline.
+            Demonstrates middleware pipeline configuration
+            </summary>
+            <param name="app">Application builder</param>
+            <param name="env">Web host environment</param>
+        </member>
+    </members>
+</doc>

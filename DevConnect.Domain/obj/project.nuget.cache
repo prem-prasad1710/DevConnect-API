@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "96qNUQFqoog=",
+  "success": true,
+  "projectFilePath": "/Users/premprasad/Downloads/DevConnect/DevConnect.Domain/DevConnect.Domain.csproj",
+  "expectedPackageFiles": [
+    "/Users/premprasad/.nuget/packages/system.componentmodel.annotations/5.0.0/system.componentmodel.annotations.5.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

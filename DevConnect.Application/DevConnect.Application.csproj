@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.ComponentModel.Annotations" Version="5.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DevConnect.Domain\DevConnect.Domain.csproj" />
+    <ProjectReference Include="..\DevConnect.Infrastructure\DevConnect.Infrastructure.csproj" />
+    <ProjectReference Include="..\DevConnect.Shared\DevConnect.Shared.csproj" />
+  </ItemGroup>
+
+</Project>

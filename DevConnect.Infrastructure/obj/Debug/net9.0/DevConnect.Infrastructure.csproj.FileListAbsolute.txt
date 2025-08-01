@@ -1,0 +1,17 @@
+/Users/premprasad/Downloads/DevConnect/DevConnect.Infrastructure/bin/Debug/net9.0/DevConnect.Infrastructure.deps.json
+/Users/premprasad/Downloads/DevConnect/DevConnect.Infrastructure/bin/Debug/net9.0/DevConnect.Infrastructure.dll
+/Users/premprasad/Downloads/DevConnect/DevConnect.Infrastructure/bin/Debug/net9.0/DevConnect.Infrastructure.pdb
+/Users/premprasad/Downloads/DevConnect/DevConnect.Infrastructure/bin/Debug/net9.0/DevConnect.Domain.dll
+/Users/premprasad/Downloads/DevConnect/DevConnect.Infrastructure/bin/Debug/net9.0/DevConnect.Persistence.dll
+/Users/premprasad/Downloads/DevConnect/DevConnect.Infrastructure/bin/Debug/net9.0/DevConnect.Domain.pdb
+/Users/premprasad/Downloads/DevConnect/DevConnect.Infrastructure/bin/Debug/net9.0/DevConnect.Persistence.pdb
+/Users/premprasad/Downloads/DevConnect/DevConnect.Infrastructure/obj/Debug/net9.0/DevConnect.Infrastructure.csproj.AssemblyReference.cache
+/Users/premprasad/Downloads/DevConnect/DevConnect.Infrastructure/obj/Debug/net9.0/DevConnect.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/Users/premprasad/Downloads/DevConnect/DevConnect.Infrastructure/obj/Debug/net9.0/DevConnect.Infrastructure.AssemblyInfoInputs.cache
+/Users/premprasad/Downloads/DevConnect/DevConnect.Infrastructure/obj/Debug/net9.0/DevConnect.Infrastructure.AssemblyInfo.cs
+/Users/premprasad/Downloads/DevConnect/DevConnect.Infrastructure/obj/Debug/net9.0/DevConnect.Infrastructure.csproj.CoreCompileInputs.cache
+/Users/premprasad/Downloads/DevConnect/DevConnect.Infrastructure/obj/Debug/net9.0/DevConne.AB0CBCC5.Up2Date
+/Users/premprasad/Downloads/DevConnect/DevConnect.Infrastructure/obj/Debug/net9.0/DevConnect.Infrastructure.dll
+/Users/premprasad/Downloads/DevConnect/DevConnect.Infrastructure/obj/Debug/net9.0/refint/DevConnect.Infrastructure.dll
+/Users/premprasad/Downloads/DevConnect/DevConnect.Infrastructure/obj/Debug/net9.0/DevConnect.Infrastructure.pdb
+/Users/premprasad/Downloads/DevConnect/DevConnect.Infrastructure/obj/Debug/net9.0/ref/DevConnect.Infrastructure.dll

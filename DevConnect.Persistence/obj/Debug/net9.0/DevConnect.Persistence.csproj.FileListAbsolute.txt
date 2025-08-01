@@ -1,0 +1,17 @@
+/Users/premprasad/Downloads/DevConnect/DevConnect.Persistence/bin/Debug/net9.0/DevConnect.Persistence.deps.json
+/Users/premprasad/Downloads/DevConnect/DevConnect.Persistence/bin/Debug/net9.0/DevConnect.Persistence.runtimeconfig.json
+/Users/premprasad/Downloads/DevConnect/DevConnect.Persistence/bin/Debug/net9.0/DevConnect.Persistence.dll
+/Users/premprasad/Downloads/DevConnect/DevConnect.Persistence/bin/Debug/net9.0/DevConnect.Persistence.pdb
+/Users/premprasad/Downloads/DevConnect/DevConnect.Persistence/bin/Debug/net9.0/DevConnect.Domain.dll
+/Users/premprasad/Downloads/DevConnect/DevConnect.Persistence/bin/Debug/net9.0/DevConnect.Domain.pdb
+/Users/premprasad/Downloads/DevConnect/DevConnect.Persistence/obj/Debug/net9.0/DevConnect.Persistence.csproj.AssemblyReference.cache
+/Users/premprasad/Downloads/DevConnect/DevConnect.Persistence/obj/Debug/net9.0/DevConnect.Persistence.GeneratedMSBuildEditorConfig.editorconfig
+/Users/premprasad/Downloads/DevConnect/DevConnect.Persistence/obj/Debug/net9.0/DevConnect.Persistence.AssemblyInfoInputs.cache
+/Users/premprasad/Downloads/DevConnect/DevConnect.Persistence/obj/Debug/net9.0/DevConnect.Persistence.AssemblyInfo.cs
+/Users/premprasad/Downloads/DevConnect/DevConnect.Persistence/obj/Debug/net9.0/DevConnect.Persistence.csproj.CoreCompileInputs.cache
+/Users/premprasad/Downloads/DevConnect/DevConnect.Persistence/obj/Debug/net9.0/DevConne.C4845071.Up2Date
+/Users/premprasad/Downloads/DevConnect/DevConnect.Persistence/obj/Debug/net9.0/DevConnect.Persistence.dll
+/Users/premprasad/Downloads/DevConnect/DevConnect.Persistence/obj/Debug/net9.0/refint/DevConnect.Persistence.dll
+/Users/premprasad/Downloads/DevConnect/DevConnect.Persistence/obj/Debug/net9.0/DevConnect.Persistence.pdb
+/Users/premprasad/Downloads/DevConnect/DevConnect.Persistence/obj/Debug/net9.0/DevConnect.Persistence.genruntimeconfig.cache
+/Users/premprasad/Downloads/DevConnect/DevConnect.Persistence/obj/Debug/net9.0/ref/DevConnect.Persistence.dll
