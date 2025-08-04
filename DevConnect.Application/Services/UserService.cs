@@ -233,7 +233,7 @@ namespace DevConnect.Application.Services
                 }
 
                 // Update user properties
-                user.UpdateProfile(updateUserDto.Name.Trim(), updateUserDto.Bio?.Trim());
+                user.UpdateProfile(updateUserDto.Name.Trim(), updateUserDto.Email.Trim(), updateUserDto.Bio?.Trim());
 
                 // Save changes
                 var updatedUser = await _userRepository.UpdateAsync(user);

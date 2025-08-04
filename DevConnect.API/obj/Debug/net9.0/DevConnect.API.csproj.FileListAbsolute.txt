@@ -151,3 +151,4 @@
 /Users/premprasad/Downloads/DevConnect/DevConnect.API/obj/Debug/net9.0/DevConnect.API.pdb
 /Users/premprasad/Downloads/DevConnect/DevConnect.API/obj/Debug/net9.0/DevConnect.API.genruntimeconfig.cache
 /Users/premprasad/Downloads/DevConnect/DevConnect.API/obj/Debug/net9.0/ref/DevConnect.API.dll
+/Users/premprasad/Downloads/DevConnect/DevConnect.API/obj/Debug/net9.0/DevConnect.API.sourcelink.json

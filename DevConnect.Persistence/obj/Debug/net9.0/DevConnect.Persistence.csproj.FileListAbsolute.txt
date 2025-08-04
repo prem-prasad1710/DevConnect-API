@@ -15,3 +15,4 @@
 /Users/premprasad/Downloads/DevConnect/DevConnect.Persistence/obj/Debug/net9.0/DevConnect.Persistence.pdb
 /Users/premprasad/Downloads/DevConnect/DevConnect.Persistence/obj/Debug/net9.0/DevConnect.Persistence.genruntimeconfig.cache
 /Users/premprasad/Downloads/DevConnect/DevConnect.Persistence/obj/Debug/net9.0/ref/DevConnect.Persistence.dll
+/Users/premprasad/Downloads/DevConnect/DevConnect.Persistence/obj/Debug/net9.0/DevConnect.Persistence.sourcelink.json

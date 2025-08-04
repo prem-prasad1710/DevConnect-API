@@ -19,3 +19,4 @@
 /Users/premprasad/Downloads/DevConnect/DevConnect.Application/obj/Debug/net9.0/refint/DevConnect.Application.dll
 /Users/premprasad/Downloads/DevConnect/DevConnect.Application/obj/Debug/net9.0/DevConnect.Application.pdb
 /Users/premprasad/Downloads/DevConnect/DevConnect.Application/obj/Debug/net9.0/ref/DevConnect.Application.dll
+/Users/premprasad/Downloads/DevConnect/DevConnect.Application/obj/Debug/net9.0/DevConnect.Application.sourcelink.json

@@ -15,3 +15,4 @@
 /Users/premprasad/Downloads/DevConnect/DevConnect.Infrastructure/obj/Debug/net9.0/refint/DevConnect.Infrastructure.dll
 /Users/premprasad/Downloads/DevConnect/DevConnect.Infrastructure/obj/Debug/net9.0/DevConnect.Infrastructure.pdb
 /Users/premprasad/Downloads/DevConnect/DevConnect.Infrastructure/obj/Debug/net9.0/ref/DevConnect.Infrastructure.dll
+/Users/premprasad/Downloads/DevConnect/DevConnect.Infrastructure/obj/Debug/net9.0/DevConnect.Infrastructure.sourcelink.json

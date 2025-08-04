@@ -101,13 +101,18 @@ namespace DevConnect.Domain.Entities
         /// Demonstrates method-based entity updates with validation
         /// </summary>
         /// <param name="name">New name</param>
+        /// <param name="email">New email address</param>
         /// <param name="bio">New biography</param>
-        public void UpdateProfile(string name, string? bio = null)
+        public void UpdateProfile(string name, string email, string? bio = null)
         {
             if (string.IsNullOrWhiteSpace(name))
                 throw new ArgumentException("Name cannot be empty", nameof(name));
+            
+            if (string.IsNullOrWhiteSpace(email))
+                throw new ArgumentException("Email cannot be empty", nameof(email));
 
             Name = name.Trim();
+            Email = email.Trim().ToLowerInvariant();
             Bio = bio?.Trim();
             UpdatedAt = DateTime.UtcNow;
         }
